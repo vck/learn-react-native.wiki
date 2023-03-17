@@ -1,0 +1,1 @@
+- Handle routing based on condition using react-navigation [see](https://stackoverflow.com/questions/70400502/change-states-as-well-as-navigating-to-another-screen)
